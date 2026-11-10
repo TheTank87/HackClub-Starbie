@@ -19,7 +19,7 @@ I used the official guide as reference to get started.
 # BOM
 | Parts | Qty | Supplier | Cost/Item | Total Cost | Link |
 |-------|-------|-------|-------|-------|-------|
-| XIAO ESP32 c3 | 1 | LCSC | $5.00 | $5.00 | https://seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html |
+| XIAO ESP32 c3 | 1 | Amazon | $5.00 | $5.00 | https://www.amazon.com/gp/product/B0DGX3LSC7/ref=ox_sc_act_image_1?th=1 |
 | 0.96 OLED | 1 | Amazon | $2.50 | $2.50 | https://www.amazon.com/dp/B0GBVWBWCR | 
 |MPU6050|1|Amazon|$2.29|$2.29|https://www.amazon.com/dp/B0943SGP34|
 |DHT11|1|Amazon|$3.33|$3.33|https://www.amazon.com/dp/B0BLG7R99R|
